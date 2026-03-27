@@ -1,0 +1,46 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "produto": "Jogo 1",
+      "descricao": "Descrição do Jogo 1",
+      "foto": "jogo1.PNG",
+      "preco": 5000
+    },
+    {
+      "id": 3,
+      "produto": "Jogo 3",
+      "descricao": "Descrição do Jogo 3",
+      "foto": "jogo3.PNG",
+      "preco": 5000
+    },
+    {
+      "produto": "Quebra cabeça",
+      "descricao": "joguinho infantil",
+      "foto": "jogo4.PNG",
+      "preco": 300,
+      "id": 4
+    },
+    {
+      "produto": "Jogo infantil",
+      "descricao": "menores de 6 anos ",
+      "foto": "jogo5.PNG",
+      "preco": 254.89,
+      "id": 5
+    },
+    {
+      "produto": "JOGO DA MEMÓRIA",
+      "descricao": "jogo para criançada",
+      "foto": "jogo7.png",
+      "preco": 300,
+      "id": 6
+    },
+    {
+      "produto": "JOGOS PARA ADOLESCENTES",
+      "descricao": "É um  clássico jogo de tabuleiro",
+      "foto": "jogo4.PNG",
+      "preco": 458.99,
+      "id": 7
+    }
+  ]
+}
